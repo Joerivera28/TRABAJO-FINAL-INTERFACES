@@ -1,0 +1,49 @@
+DIAGRAMA ENTIDAD-RELACIÓN - BIBLIOTECA DIGITAL
+
+USUARIOS
+---------
+PK id_usuario
+   nombre
+   correo
+   telefono
+   password
+   fecha_registro
+        |
+        | 1:N
+        v
+PRESTAMOS
+---------
+PK id_prestamo
+FK id_usuario
+FK id_libro
+   fecha_prestamo
+   fecha_devolucion
+   estado
+        ^
+        | N:1
+        |
+LIBROS
+---------
+PK id_libro
+   titulo
+   autor
+   categoria
+   anio_publicacion
+   disponible
+   fecha_registro
+        |
+        | 1:N
+        v
+RESERVAS
+---------
+PK id_reserva
+FK id_usuario
+FK id_libro
+   fecha_reserva
+   estado
+
+Relaciones:
+USUARIOS 1 ---- N PRESTAMOS
+LIBROS   1 ---- N PRESTAMOS
+USUARIOS 1 ---- N RESERVAS
+LIBROS   1 ---- N RESERVAS

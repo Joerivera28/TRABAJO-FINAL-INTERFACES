@@ -1,0 +1,91 @@
+{
+  "info": {
+    "_postman_id": "biblioteca-digital-api",
+    "name": "Biblioteca Digital API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000"
+    }
+  ],
+  "item": [
+    {
+      "name": "Listar libros",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/libros"
+      }
+    },
+    {
+      "name": "Crear libro",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"titulo\": \"El Hobbit\",\n  \"autor\": \"J. R. R. Tolkien\",\n  \"categoria\": \"Fantasía\",\n  \"anio_publicacion\": 1937\n}"
+        },
+        "url": "{{baseUrl}}/api/libros"
+      }
+    },
+    {
+      "name": "Actualizar libro",
+      "request": {
+        "method": "PUT",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"titulo\": \"El Hobbit - Edición actualizada\",\n  \"autor\": \"J. R. R. Tolkien\",\n  \"categoria\": \"Fantasía\",\n  \"anio_publicacion\": 1937\n}"
+        },
+        "url": "{{baseUrl}}/api/libros/1"
+      }
+    },
+    {
+      "name": "Eliminar libro",
+      "request": {
+        "method": "DELETE",
+        "url": "{{baseUrl}}/api/libros/1"
+      }
+    },
+    {
+      "name": "Listar usuarios",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/usuarios"
+      }
+    },
+    {
+      "name": "Crear usuario",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nombre\": \"Pedro Pérez\",\n  \"correo\": \"pedro@biblioteca.com\",\n  \"telefono\": \"999777888\",\n  \"password\": \"123456\"\n}"
+        },
+        "url": "{{baseUrl}}/api/usuarios"
+      }
+    },
+    {
+      "name": "Listar reservas",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/reservas"
+      }
+    },
+    {
+      "name": "Crear reserva",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"id_usuario\": 1,\n  \"id_libro\": 2\n}"
+        },
+        "url": "{{baseUrl}}/api/reservas"
+      }
+    }
+  ]
+}

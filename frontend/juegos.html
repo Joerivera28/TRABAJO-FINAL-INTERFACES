@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CyberGames - Gestión de Juegos</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="navbar simple">
+    <a href="index.html" class="logo">🎮 CyberGames</a>
+    <div class="nav-links">
+      <a href="index.html">Inicio</a>
+      <a href="juegos.html" class="active">Juegos</a>
+      <a href="usuarios.html">Usuarios</a>
+      <a href="alquileres.html">Reservas</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-title">
+      <h1>Catálogo de Videojuegos</h1>
+    </div>
+
+    <!-- Mensajes de alerta dinámicos -->
+    <div id="mensaje" class="mensaje"></div>
+
+    <!-- Formulario para Registrar Videojuego -->
+    <section class="form-card">
+      <h2>Registrar Nuevo Juego</h2>
+      <form id="formJuego">
+        <div class="form-grid">
+          <div>
+            <label for="titulo">Título del juego</label>
+            <input type="text" id="titulo" required placeholder="Ej. Cyberpunk 2077">
+          </div>
+          <div>
+            <label for="desarrolladora">Desarrolladora</label>
+            <input type="text" id="desarrolladora" required placeholder="Ej. CD Projekt Red">
+          </div>
+          <div>
+            <label for="genero">Género</label>
+            <input type="text" id="genero" required placeholder="Ej. RPG / Acción">
+          </div>
+          <div>
+            <label for="anio_lanzamiento">Año de Lanzamiento</label>
+            <input type="number" id="anio_lanzamiento" placeholder="Ej. 2020">
+          </div>
+        </div>
+        <button type="submit" class="btn">Guardar Juego</button>
+      </form>
+    </section>
+
+    <!-- Tabla de Listado conectada a SQL -->
+    <section class="table-card">
+      <h2>Inventario Actual (SQL)</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Título</th>
+              <th>Desarrolladora</th>
+              <th>Género</th>
+              <th>Año</th>
+              <th>Estado</th>
+              <th>Acciones</th>
+            </tr>
+          </thead>
+          <tbody id="tablaJuegos">
+            <!-- Los datos de la base de datos se inyectarán aquí mediante app.js -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>CyberGames · Proyecto académico</footer>
+
+  <!-- Script principal del frontend -->
+  <script src="./js/app.js"></script>
+</body>
+</html>
