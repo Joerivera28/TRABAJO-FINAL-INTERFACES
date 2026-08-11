@@ -77,7 +77,7 @@ async function actualizarUsuario(req, res, next) {
 
 async function eliminarUsuario(req, res, next) {
   try {
-    const [result] = await pool.query(
+    const [result] = await db.query(
       'DELETE FROM usuarios WHERE id_usuario = ?',
       [req.params.id]
     );

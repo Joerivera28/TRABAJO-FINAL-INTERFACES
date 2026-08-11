@@ -1,7 +1,7 @@
 {
   "info": {
-    "_postman_id": "biblioteca-digital-api",
-    "name": "Biblioteca Digital API",
+    "_postman_id": "cyber-games-api",
+    "name": "CyberGames API",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
   "variable": [
@@ -12,41 +12,41 @@
   ],
   "item": [
     {
-      "name": "Listar libros",
+      "name": "Listar juegos",
       "request": {
         "method": "GET",
-        "url": "{{baseUrl}}/api/libros"
+        "url": "{{baseUrl}}/api/juegos"
       }
     },
     {
-      "name": "Crear libro",
+      "name": "Crear juego",
       "request": {
         "method": "POST",
         "header": [{"key": "Content-Type", "value": "application/json"}],
         "body": {
           "mode": "raw",
-          "raw": "{\n  \"titulo\": \"El Hobbit\",\n  \"autor\": \"J. R. R. Tolkien\",\n  \"categoria\": \"Fantasía\",\n  \"anio_publicacion\": 1937\n}"
+          "raw": "{\n  \"titulo\": \"Call Of Duty\",\n  \"desarrolladora\": \"Activision\",\n  \"genero\": \"Acción\",\n  \"anio_lanzamiento\": 2022\n}"
         },
-        "url": "{{baseUrl}}/api/libros"
+        "url": "{{baseUrl}}/api/juegos"
       }
     },
     {
-      "name": "Actualizar libro",
+      "name": "Actualizar juego",
       "request": {
         "method": "PUT",
         "header": [{"key": "Content-Type", "value": "application/json"}],
         "body": {
           "mode": "raw",
-          "raw": "{\n  \"titulo\": \"El Hobbit - Edición actualizada\",\n  \"autor\": \"J. R. R. Tolkien\",\n  \"categoria\": \"Fantasía\",\n  \"anio_publicacion\": 1937\n}"
+          "raw": "{\n  \"titulo\": \"Call Of Duty - Edición Especial\",\n  \"desarrolladora\": \"Activision\",\n  \"genero\": \"Acción\",\n  \"anio_lanzamiento\": 2022\n}"
         },
-        "url": "{{baseUrl}}/api/libros/1"
+        "url": "{{baseUrl}}/api/juegos/1"
       }
     },
     {
-      "name": "Eliminar libro",
+      "name": "Eliminar juego",
       "request": {
         "method": "DELETE",
-        "url": "{{baseUrl}}/api/libros/1"
+        "url": "{{baseUrl}}/api/juegos/1"
       }
     },
     {
@@ -63,7 +63,7 @@
         "header": [{"key": "Content-Type", "value": "application/json"}],
         "body": {
           "mode": "raw",
-          "raw": "{\n  \"nombre\": \"Pedro Pérez\",\n  \"correo\": \"pedro@biblioteca.com\",\n  \"telefono\": \"999777888\",\n  \"password\": \"123456\"\n}"
+          "raw": "{\n  \"nombre\": \"Bernabe Inche\",\n  \"correo\": \"bernabe@cybergames.com\"\n}"
         },
         "url": "{{baseUrl}}/api/usuarios"
       }
@@ -82,7 +82,7 @@
         "header": [{"key": "Content-Type", "value": "application/json"}],
         "body": {
           "mode": "raw",
-          "raw": "{\n  \"id_usuario\": 1,\n  \"id_libro\": 2\n}"
+          "raw": "{\n  \"id_usuario\": 1,\n  \"id_juego\": 1\n}"
         },
         "url": "{{baseUrl}}/api/reservas"
       }
