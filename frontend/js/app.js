@@ -242,8 +242,8 @@ async function cargarReservas() {
         const fila = document.createElement('tr');
         fila.innerHTML = `
           <td>#${escapeHtml(reserva.id_reserva || reserva.id_prestamo || reserva.id)}</td>
-          <td><strong>${escapeHtml(reserva.usuario || 'N/A')}</strong></td>
-          <td>${escapeHtml(reserva.juego || 'N/A')}</td>
+          <td><strong>${escapeHtml(reserva.nombre_usuario || reserva.usuario || 'N/A')}</strong></td>
+          <td>${escapeHtml(reserva.titulo_juego || reserva.juego || 'N/A')}</td>
           <td>${escapeHtml(reserva.fecha_reserva || reserva.fecha_prestamo || 'N/A')}</td>
           <td><span class="badge available">${escapeHtml(reserva.estado || 'ACTIVA')}</span></td>
           <td>

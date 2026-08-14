@@ -1,7 +1,7 @@
 {
-  "name": "biblioteca-digital-backend",
+  "name": "CYBER_GAMER-backend",
   "version": "1.0.0",
-  "description": "Backend de biblioteca digital con Node.js, Express y MySQL",
+  "description": "Juego de estrategia en tiempo real con Node.js, Express y MySQL",
   "main": "app.js",
   "scripts": {
     "start": "node app.js",
